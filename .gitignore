@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+var/*
+!var/.gitkeep
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.docx
+*.xlsx
+.ollama/
+output/
+deliverables/

@@ -1,0 +1,10 @@
+[project]
+name = "regmap"
+version = "0.1.0"
+description = "Evidence-first regulatory requirement workbench for the non-bank payment industry"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"
+

@@ -1,0 +1,21 @@
+[
+  {"code":"LICENSE","name":"许可与公司治理","description":"许可、股权、资本、治理和重大变更。","sort_order":1},
+  {"code":"PAYMENT","name":"支付业务管理","description":"储值账户运营、支付交易处理与业务边界。","sort_order":2},
+  {"code":"ACCOUNT","name":"客户及支付账户","description":"客户识别、账户开立、使用和注销。","sort_order":3},
+  {"code":"MERCHANT","name":"特约商户管理","description":"从准入、签约到持续管理、风险处置与退出。","sort_order":4},
+  {"code":"TERMINAL","name":"支付受理终端","description":"终端布放、定位、序列号、接口和使用管理。","sort_order":5},
+  {"code":"RESERVE","name":"客户备付金","description":"备付金归集、存管、划转与核对。","sort_order":6},
+  {"code":"CLEARING","name":"清算与结算","description":"资金路径、清算结算和异常处理。","sort_order":7},
+  {"code":"AML","name":"反洗钱与反恐怖融资","description":"尽职调查、交易监测、报告与记录保存。","sort_order":8},
+  {"code":"FRAUD","name":"涉诈涉赌风险治理","description":"异常账户、可疑交易和风险联防联控。","sort_order":9},
+  {"code":"CONSUMER","name":"消费者权益保护","description":"告知、披露、投诉、争议和公平服务。","sort_order":10},
+  {"code":"DATA","name":"数据与个人信息保护","description":"数据分类、授权、安全、出境和留存。","sort_order":11},
+  {"code":"TECH","name":"信息科技与业务连续性","description":"系统安全、技术风险、灾备和连续运营。","sort_order":12},
+  {"code":"OUTSOURCING","name":"外包机构管理","description":"准入、协议、监督、转委托和退出。","sort_order":13},
+  {"code":"CROSSBORDER","name":"跨境支付与外汇","description":"跨境收付、外汇、贸易背景和申报。","sort_order":14},
+  {"code":"MARKETING","name":"产品营销宣传","description":"事实边界、资质表达、审批与留痕。","sort_order":15},
+  {"code":"REPORTING","name":"监管报告与重大事项","description":"定期报告、即时报告和重大事项管理。","sort_order":16},
+  {"code":"ENFORCEMENT","name":"监管检查与行政处罚","description":"检查程序、整改、处罚与证据管理。","sort_order":17},
+  {"code":"PREPAID","name":"预付卡","description":"预付卡发行、受理、资金和消费者保护。","sort_order":18}
+]
+

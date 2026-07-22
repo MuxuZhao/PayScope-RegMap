@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RegMap - 非银支付现行监管要求地图">
+  <title>RegMap · 监管要求工作台</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div><strong>RegMap</strong><small>支付监管要求地图</small></div>
+      </div>
+      <nav aria-label="主导航">
+        <button class="nav-item active" data-view="overview"><span>⌂</span> 总览</button>
+        <button class="nav-item" data-view="query"><span>⌕</span> 监管问答</button>
+        <button class="nav-item" data-view="topics"><span>◇</span> 主题地图</button>
+        <button class="nav-item" data-view="documents"><span>▤</span> 文件总账</button>
+        <button class="nav-item" data-view="governance"><span>✓</span> 证据治理</button>
+      </nav>
+      <div class="side-card">
+        <div class="eyebrow">运行原则</div>
+        <p>现行性未知，就明确说未知。每项主张均保留来源、状态与复核入口。</p>
+      </div>
+      <div class="side-footer">
+        <span class="status-dot"></span>
+        <div><strong id="modelMode">可复验证据模式</strong><small>本地 · 隐私优先</small></div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <p class="breadcrumb">PayScope / <span id="breadcrumb">总览</span></p>
+          <h1 id="pageTitle">监管知识，先证据后结论</h1>
+        </div>
+        <div class="top-actions">
+          <span class="snapshot">知识快照 <strong>2024-07-29</strong></span>
+          <button class="icon-btn" id="refreshBtn" aria-label="刷新">↻</button>
+        </div>
+      </header>
+
+      <section class="view active" id="view-overview">
+        <div class="hero-grid">
+          <article class="hero-panel">
+            <div class="eyebrow accent">EVIDENCE-FIRST REGULATORY AI</div>
+            <h2>把法规文件，变成<br><span>可执行的监管要求。</span></h2>
+            <p>RegMap 先识别适用范围，再检索结构化 Requirement 与条款证据，最后由证据核验智能体拦截过期引用和无证据结论。</p>
+            <div class="hero-actions">
+              <button class="primary" data-jump="query">开始监管研究 <span>→</span></button>
+              <button class="secondary" data-jump="topics">浏览主题地图</button>
+            </div>
+            <div class="trust-row">
+              <span>✓ 本地私有索引</span><span>✓ 条款级追溯</span><span>✓ 人工复核闸门</span>
+            </div>
+          </article>
+          <article class="flow-panel">
+            <div class="flow-head"><span>多智能体证据流水线</span><span class="live-pill">LIVE</span></div>
+            <div class="flow-node"><i>01</i><div><strong>Planner</strong><small>任务拆解与适用条件识别</small></div><b>0.03s</b></div>
+            <div class="flow-line"></div>
+            <div class="flow-node"><i>02</i><div><strong>Retriever</strong><small>Requirement → Clause → Document</small></div><b>LOCAL</b></div>
+            <div class="flow-line"></div>
+            <div class="flow-node"><i>03</i><div><strong>Verifier</strong><small>状态、证据等级与结论核验</small></div><b>GUARD</b></div>
+            <div class="flow-line"></div>
+            <div class="flow-node"><i>04</i><div><strong>Deliverer</strong><small>研究报告、控制清单与复核包</small></div><b>JSON</b></div>
+          </article>
+        </div>
+
+        <div class="metrics" id="metrics">
+          <article><span>监管文件</span><strong>—</strong><small>目录总账</small></article>
+          <article><span>正文段落</span><strong>—</strong><small>本地证据语料</small></article>
+          <article><span>监管主题</span><strong>—</strong><small>面向业务重组</small></article>
+          <article><span>样板要求</span><strong>—</strong><small>特约商户全生命周期</small></article>
+        </div>
+
+        <div class="two-col">
+          <article class="panel">
+            <div class="panel-title"><div><span class="eyebrow">QUICK START</span><h3>用真实工作问题开始</h3></div></div>
+            <div class="prompt-list">
+              <button class="prompt" data-question="支付机构对特约商户需要开展哪些持续管理？"><span>01</span><div><strong>商户持续管理</strong><small>归并巡检、信息更新、终端与交易风险要求</small></div><b>→</b></button>
+              <button class="prompt" data-question="网络特约商户的交易监测和接口使用应关注什么？"><span>02</span><div><strong>网络商户风险</strong><small>网站、订单、接口挪用与异常交易证据</small></div><b>→</b></button>
+              <button class="prompt" data-question="受理终端与特约商户经营场所如何进行一致性管理？"><span>03</span><div><strong>受理终端治理</strong><small>终端身份、位置、场景和异常迁移</small></div><b>→</b></button>
+            </div>
+          </article>
+          <article class="panel quality-panel">
+            <div class="panel-title"><div><span class="eyebrow">QUALITY GATES</span><h3>回答前的四道闸门</h3></div></div>
+            <div class="quality-list">
+              <div><span class="ring">A</span><div><strong>有效性</strong><small>废止、替代、部分有效和待核验</small></div></div>
+              <div><span class="ring">B</span><div><strong>适用性</strong><small>主体、牌照、业务、客户和渠道</small></div></div>
+              <div><span class="ring">C</span><div><strong>支持度</strong><small>主张是否被条款原文直接支持</small></div></div>
+              <div><span class="ring">D</span><div><strong>不确定性</strong><small>证据不足时升级人工而非猜测</small></div></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="view-query">
+        <div class="query-layout">
+          <article class="query-main">
+            <div class="query-box">
+              <label for="questionInput">输入你的监管研究任务</label>
+              <textarea id="questionInput" rows="3" placeholder="例如：支付机构对特约商户需要开展哪些持续管理？"></textarea>
+              <div class="query-tools"><span>回答将显示截至日期、候选要求、证据卡和不确定性</span><button class="primary" id="askBtn">运行证据流水线 <span>→</span></button></div>
+            </div>
+          <div id="queryEmpty" class="empty-state"><div class="empty-icon">⌕</div><h3>输入监管研究任务</h3><p>系统将展示处理过程与可下载的结构化交付物。</p></div>
+            <div id="queryLoading" class="loading hidden"><span></span><div><strong>正在重建证据链</strong><small id="loadingText">Planner 正在拆解任务…</small></div></div>
+            <div id="queryResult" class="hidden"></div>
+          </article>
+          <aside class="trace-panel">
+            <div class="panel-title"><div><span class="eyebrow">AGENT TRACE</span><h3>执行轨迹</h3></div></div>
+            <div id="traceList" class="trace-list"><p class="muted">运行任务后显示每个智能体的输入与状态。</p></div>
+            <div class="guard-card"><span>!</span><div><strong>默认安全策略</strong><p>手册与目录的现行状态未核验时，系统自动抑制“现行有效”表述。</p></div></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="view-topics">
+        <div class="section-intro"><div><span class="eyebrow accent">REGULATORY TOPIC MAP</span><h2>从文件目录切换到业务主题</h2><p>每个主题最终连接监管要求、适用规则、控制措施与证据条款。</p></div><span class="count-pill" id="topicCount">18 个主题</span></div>
+        <div class="topic-grid" id="topicGrid"></div>
+      </section>
+
+      <section class="view" id="view-documents">
+        <div class="section-intro"><div><span class="eyebrow accent">REGULATORY REGISTRY</span><h2>监管文件总账</h2><p>旧资料可以检索，但未经复核不得作为现行结论。</p></div></div>
+        <div class="table-panel">
+          <div class="table-tools"><input id="documentSearch" type="search" placeholder="搜索文件名称、文号、机关或章节"><button class="secondary" id="documentSearchBtn">搜索</button></div>
+          <div class="table-wrap"><table><thead><tr><th>章节</th><th>文件名称</th><th>文号</th><th>发布机关</th><th>证据等级</th><th>状态</th></tr></thead><tbody id="documentRows"></tbody></table></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-governance">
+        <div class="section-intro"><div><span class="eyebrow accent">HUMAN-IN-THE-LOOP</span><h2>证据治理中心</h2><p>AI 提取候选知识，人类确认监管状态。每次修改都应可审计、可回退。</p></div></div>
+        <div class="governance-grid">
+          <article class="panel governance-hero"><span class="eyebrow">CURRENT GATE</span><h3>2024 手册 → 2026 现行库</h3><p>当前导入内容统一进入待核验队列。完成官方来源、替代关系和条款级状态复核后，才可升级为正式证据。</p><div class="progress"><span style="width:18%"></span></div><small>18% · 已完成结构化样板，现行性仍需专家确认</small></article>
+          <article class="panel"><span class="eyebrow">QUEUE</span><h3>待完成治理任务</h3><ul class="check-list"><li><span>1</span>核验 2024-07-29 后新增、修订与废止文件</li><li><span>2</span>将手册章节定位升级为条、款、项</li><li><span>3</span>为 10 项 Requirement 建立双人复核</li><li><span>4</span>接入官网增量更新与网页快照</li></ul></article>
+          <article class="panel"><span class="eyebrow">EVIDENCE GRADES</span><h3>证据分级</h3><div class="grade-list"><span><b>L1</b> 法律、法规、规章</span><span><b>L2</b> 正式监管文件、公告</span><span><b>L3</b> 自律规则、标准规范</span><span><b>L4–L5</b> 官方解释、处罚与风险提示</span><span><b>L6–L8</b> 行业解释、网络资料、模型推断</span></div></article>
+          <article class="panel"><span class="eyebrow">PRIVACY</span><h3>开源与私有数据隔离</h3><p>公开仓库只包含引擎、数据结构和脱敏样例；完整合规手册、客户材料与内部判断保存在本地私有索引中。</p><div class="privacy-diagram"><span>开源引擎</span><i>＋</i><span>公开样例</span><i>＋</i><span class="private">私有插件</span></div></article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

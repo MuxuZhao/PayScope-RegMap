@@ -1,0 +1,12 @@
+services:
+  regmap:
+    build: .
+    network_mode: host
+    environment:
+      REGMAP_HOST: 127.0.0.1
+      REGMAP_PORT: 8501
+      REGMAP_MODEL_BASE_URL: ${REGMAP_MODEL_BASE_URL:-http://127.0.0.1:11434/v1}
+      REGMAP_MODEL_API_KEY: ${REGMAP_MODEL_API_KEY:-ollama}
+      REGMAP_MODEL_NAME: ${REGMAP_MODEL_NAME:-qwen3.6:35b-a3b}
+    volumes:
+      - ./var:/app/var
